@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipline: Clipboard history for your Mac</title>
+<meta name="description" content="Clipline is a free, open-source macOS menu bar app that keeps the text, images and files you copy and brings them back with one shortcut.">
+<meta property="og:title" content="Clipline">
+<meta property="og:description" content="Clipline is a free, open-source macOS menu bar app that keeps the text, images and files you copy and brings them back with one shortcut.">
+<meta property="og:image" content="https://tikacrazy.github.io/clipline/screenshot.png">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#0b0d12; --card:#151922; --line:#232838; --text:#e7e9ee; --muted:#9aa1b2; --accent:#0D9488; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f7f8fb; --card:#ffffff; --line:#e3e6ee; --text:#151821; --muted:#5b6274; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { text-align:center; padding:72px 0 40px; }
+  header img.icon { width:112px; height:112px; }
+  h1 { font-size:44px; margin:12px 0 4px; letter-spacing:-0.02em; }
+  .tagline { font-size:20px; color:var(--muted); margin:0 auto 28px; max-width:620px; }
+  .buttons { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:12px 22px; border-radius:12px; font-weight:600; border:1px solid var(--line); color:var(--text); background:var(--card); }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .btn:hover { text-decoration:none; filter:brightness(1.08); }
+  .meta { color:var(--muted); font-size:14px; margin-top:14px; }
+  .shot { margin:24px auto 56px; text-align:center; }
+  .shot img { max-width:100%; border-radius:14px; border:1px solid var(--line); box-shadow:0 20px 60px rgba(0,0,0,.35); }
+  h2 { font-size:26px; margin:48px 0 18px; text-align:center; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .steps { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:8px 28px; }
+  .steps li { margin:12px 0; }
+  code { background:rgba(127,127,127,.15); padding:2px 6px; border-radius:6px; font-size:14px; }
+  pre { background:rgba(127,127,127,.12); padding:12px 16px; border-radius:10px; overflow-x:auto; }
+  pre code { background:none; padding:0; }
+  .note { color:var(--muted); font-size:15px; text-align:center; max-width:680px; margin:16px auto 0; }
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:56px 0 40px; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <img class="icon" src="icon.png" alt="Clipline icon">
+  <h1>Clipline</h1>
+  <p class="tagline">Clipboard history for your Mac. Everything you copy, one shortcut away, free and open source.</p>
+  <div class="buttons">
+    <a class="btn primary" href="https://github.com/tikacrazy/clipline/releases/latest">⬇️ Download for macOS</a>
+    <a class="btn" href="https://github.com/tikacrazy/clipline">View on GitHub</a>
+  </div>
+  <p class="meta">Free and open source (MIT) · macOS 14 or later · Apple Silicon and Intel</p>
+</header>
+
+<div class="wrap shot"><img src="screenshot.png" alt="Clipline's history window with a search box and a list of copied items"></div>
+
+<main class="wrap">
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><h3>📋 Everything you copy</h3><p>Text, links, images, screenshots and files. Copy something twice and it simply moves to the top.</p></div>
+    <div class="card"><h3>⌨️ One shortcut, anywhere</h3><p>Press ⌃⌥V over any app, type a few letters, press ↩. It is pasted where you were typing.</p></div>
+    <div class="card"><h3>📌 Pins</h3><p>Keep the snippets you use often on top. Pinned items are never removed.</p></div>
+    <div class="card"><h3>🔐 Passwords skipped</h3><p>Copies from password managers, and anything marked as secret, are never saved.</p></div>
+    <div class="card"><h3>💻 Stays on your Mac</h3><p>The history is saved in a folder only you can read. Nothing is uploaded.</p></div>
+    <div class="card"><h3>🪶 Tiny and native</h3><p>Plain Objective-C in the menu bar, 7 languages, light and dark.</p></div>
+  </div>
+
+  <h2>Install</h2>
+  <ol class="steps">
+    <li>Download <code>Clipline-x.y.z.zip</code> from the <a href="https://github.com/tikacrazy/clipline/releases/latest">latest release</a> and unzip it.</li>
+    <li>Move <b>Clipline.app</b> to your <b>Applications</b> folder and open it.</li>
+    <li>Clipline is free and not notarized by Apple, so macOS may say it can't verify the developer the first time. Open <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>, or run:
+      <pre><code>xattr -dr com.apple.quarantine /Applications/Clipline.app</code></pre></li>
+    <li>Press <b>⌃⌥V</b> and pick an item. To let Clipline paste for you, turn it on in <b>System Settings → Privacy &amp; Security → Accessibility</b> when asked. Without it, items are copied and you press ⌘V.</li>
+  </ol>
+  <p class="note">Clipline runs entirely on your Mac and collects no data. Its only network request is a daily update check to GitHub, which you can turn off.</p>
+</main>
+
+<footer class="wrap">
+  Sister apps: <a href="https://tikacrazy.github.io/taskline/">Taskline</a>, a Windows-style taskbar, <a href="https://tikacrazy.github.io/menuline/">Menuline</a>, which hides menu bar icons, and <a href="https://tikacrazy.github.io/crispline/">Crispline</a>, for sharp external displays.<br>
+  Made by <a href="https://github.com/tikacrazy">Tika Crazy</a> · <a href="https://github.com/tikacrazy/clipline/issues">Report a bug</a> · <a href="https://github.com/tikacrazy/clipline/blob/main/CHANGELOG.md">What's new</a>
+  <br><small>Apple, Mac and macOS are trademarks of Apple Inc. Clipline is not affiliated with Apple.</small>
+</footer>
+</body>
+</html>
