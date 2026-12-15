@@ -55,6 +55,7 @@ It is written in plain Objective-C and AppKit, stays in the menu bar, and keeps 
    ```bash
    xattr -dr com.apple.quarantine /Applications/Clipline.app
    ```
+   Stuck? The [step-by-step guide](https://github.com/tikacrazy/tikacrazy/blob/main/help/install-mac-apps.md) ([Tiếng Việt](https://github.com/tikacrazy/tikacrazy/blob/main/help/install-mac-apps.vi.md)) explains every message macOS shows, and why it may ask for your password.
 4. Press **⌃⌥V** and pick an item. The first time, Clipline asks for **Accessibility** access so it can paste for you: click **Open Accessibility Settings** and turn on Clipline.
 
 On first launch Clipline turns on **Launch at Login**, so your history keeps growing after a restart. You can turn this off in the menu or in Settings.
